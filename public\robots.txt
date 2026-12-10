@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /MediaAdministrator
+Disallow: /*/MediaAdministrator
+Disallow: /README-DEPLOY.md
+Allow: /
+
+# Сайт медиацентра Университета Вернадского
